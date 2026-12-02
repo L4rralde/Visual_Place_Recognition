@@ -13,3 +13,5 @@ output
 *.pt
 *.pkl
 *foo*
+*.pdf
+venvs
